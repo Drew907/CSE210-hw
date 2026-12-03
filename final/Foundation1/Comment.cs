@@ -10,6 +10,6 @@ public class Comments
 
     public void Display()
     {
-        Console.WriteLine($"{_commentName}\r\n{_comment}");
+        Console.WriteLine($"\r\n{_commentName}\r\n{_comment}");
     }
 }
